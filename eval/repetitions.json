@@ -1,0 +1,89 @@
+{
+  "reps_used": [
+    2,
+    3
+  ],
+  "models": {
+    "lightning": "Nemotron 3.5 Lightning 30B",
+    "stepfun": "StepFun step-5-preview",
+    "ultra": "Nemotron 3 Ultra 550B"
+  },
+  "arms": {
+    "v1": {
+      "lightning": [
+        {
+          "rep": 2,
+          "passed": 4,
+          "of": 12
+        },
+        {
+          "rep": 3,
+          "passed": 4,
+          "of": 12
+        }
+      ],
+      "stepfun": [
+        {
+          "rep": 2,
+          "passed": 8,
+          "of": 12
+        },
+        {
+          "rep": 3,
+          "passed": 9,
+          "of": 12
+        }
+      ],
+      "ultra": [
+        {
+          "rep": 2,
+          "passed": 8,
+          "of": 12
+        },
+        {
+          "rep": 3,
+          "passed": 11,
+          "of": 12
+        }
+      ]
+    },
+    "v2": {
+      "lightning": [
+        {
+          "rep": 2,
+          "passed": 3,
+          "of": 12
+        },
+        {
+          "rep": 3,
+          "passed": 5,
+          "of": 12
+        }
+      ],
+      "stepfun": [
+        {
+          "rep": 2,
+          "passed": 11,
+          "of": 12
+        },
+        {
+          "rep": 3,
+          "passed": 10,
+          "of": 12
+        }
+      ],
+      "ultra": [
+        {
+          "rep": 2,
+          "passed": 11,
+          "of": 12
+        },
+        {
+          "rep": 3,
+          "passed": 11,
+          "of": 12
+        }
+      ]
+    }
+  }
+}

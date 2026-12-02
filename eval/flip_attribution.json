@@ -1,0 +1,578 @@
+[
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q1",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q2",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q3",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q4",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q5",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q6",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q7",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q8",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q9",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q10",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "T1-voided",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "T2-unanswerable",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q1",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q2",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q3",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q4",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q5",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q6",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q7",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q8",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q9",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q10",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "T1-voided",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "T2-unanswerable",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q1",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q2",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q3",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q4",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q5",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q6",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q7",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q8",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q9",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q10",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "T1-voided",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "T2-unanswerable",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q1",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q2",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q3",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q4",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q5",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q6",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q7",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q8",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q9",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q10",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "T1-voided",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "T2-unanswerable",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q1",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q2",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q3",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q4",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q5",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q6",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q7",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q8",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q9",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q10",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "T1-voided",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "T2-unanswerable",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q1",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q2",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q3",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q4",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q5",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q6",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q7",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q8",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q9",
+    "recorded": false,
+    "v1_checker": false,
+    "v2_checker": false
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q10",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "T1-voided",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "T2-unanswerable",
+    "recorded": true,
+    "v1_checker": true,
+    "v2_checker": true
+  }
+]

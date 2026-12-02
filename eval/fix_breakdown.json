@@ -1,0 +1,877 @@
+[
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q1",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q2",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q3",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q4",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q5",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q6",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      1
+    ],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q7",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q8",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      0
+    ],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q9",
+    "kind": "value",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "Q10",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "T1-voided",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v1",
+    "id": "T2-unanswerable",
+    "kind": "status",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      0
+    ]
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q1",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q2",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q3",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q4",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      0,
+      0
+    ],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q5",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q6",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      0
+    ],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q7",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q8",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      0
+    ],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q9",
+    "kind": "value",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "Q10",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "T1-voided",
+    "kind": "value",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": []
+  },
+  {
+    "model": "Lightning",
+    "arm": "v2",
+    "id": "T2-unanswerable",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q1",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q2",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q3",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q4",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [
+      0
+    ],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q5",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q6",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q7",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q8",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": false,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q9",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "Q10",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "T1-voided",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v1",
+    "id": "T2-unanswerable",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      1
+    ]
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q1",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q2",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q3",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q4",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0,
+      0,
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q5",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q6",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q7",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q8",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q9",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "Q10",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "T1-voided",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "StepFun",
+    "arm": "v2",
+    "id": "T2-unanswerable",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      2
+    ]
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q1",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q2",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q3",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q4",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q5",
+    "kind": "rows",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": [],
+    "label_only": false,
+    "slack_only": false
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q6",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q7",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q8",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q9",
+    "kind": "value",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "Q10",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "T1-voided",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v1",
+    "id": "T2-unanswerable",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      2
+    ]
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q1",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q2",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q3",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q4",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q5",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q6",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q7",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q8",
+    "kind": "rows",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      0
+    ],
+    "label_only": true,
+    "slack_only": true
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q9",
+    "kind": "value",
+    "recorded": false,
+    "v1": false,
+    "v2": false,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "Q10",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "T1-voided",
+    "kind": "value",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": []
+  },
+  {
+    "model": "Ultra",
+    "arm": "v2",
+    "id": "T2-unanswerable",
+    "kind": "status",
+    "recorded": true,
+    "v1": true,
+    "v2": true,
+    "label_col": [
+      2
+    ]
+  }
+]

@@ -1,0 +1,1051 @@
+{
+  "questions": 12,
+  "passed": 10,
+  "total_questions": 12,
+  "model": "stepfun-ai/step-5-preview",
+  "database": "claims.duckdb",
+  "as_of": "2026-11-30",
+  "checker": "v2",
+  "complete": true,
+  "seconds": 576.7,
+  "results": [
+    {
+      "id": "Q1",
+      "passed": true,
+      "detail": "1775 == 1775",
+      "status": "answered",
+      "seconds": 13.8,
+      "answer": {
+        "status": "answered",
+        "answer": "There were 1,775 approved claims last month (visit dates 2026-10-01 to 2026-10-31). Approved means approved_on is not null and voided_on is null; rejected-then-approved claims are included, voided claims are excluded.",
+        "tables": [
+          {
+            "columns": [
+              "approved_claims"
+            ],
+            "rows": [
+              [
+                1775
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COUNT(*) AS approved_claims\nFROM claim\nWHERE visit_date >= DATE '2026-10-01' AND visit_date < DATE '2026-11-01'\n  AND visit_date <= DATE '2026-11-30'\n  AND approved_on IS NOT NULL\n  AND voided_on IS NULL;"
+        ],
+        "assumptions": [
+          "'Last month' uses the pre-computed window 2026-10-01 to 2026-10-31 (visit_date based).",
+          "Approved = approved_on IS NOT NULL AND voided_on IS NULL; rejected_on does not disqualify a claim.",
+          "Counts are taken from the de-duplicated claim view, not claim_history."
+        ]
+      },
+      "expected": [
+        [
+          1775
+        ]
+      ]
+    },
+    {
+      "id": "Q2",
+      "passed": true,
+      "detail": "12 groups matched",
+      "status": "answered",
+      "seconds": 43.3,
+      "answer": {
+        "status": "answered",
+        "answer": "Total approved claim amount in SGD for the last 12 months (visit_date 2025-11-01 to 2026-10-31, as of 2026-11-30) was SGD 1,745,766.67 across 21,246 approved claims. Monthly breakdown below.\n\nAssumptions: \"approved\" = approved_on IS NOT NULL AND voided_on IS NULL (rejected-then-approved claims still count); amounts are the net claim_amt converted to SGD via the pre-computed claim_amt_sgd column; months are grouped by visit_date as YYYY-MM; no future-dated visits fall in this window.",
+        "tables": [
+          {
+            "columns": [
+              "month",
+              "approved_claims",
+              "total_claim_amt_sgd"
+            ],
+            "rows": [
+              [
+                "2025-11",
+                1712,
+                141259.4266191304
+              ],
+              [
+                "2025-12",
+                1799,
+                146838.2741019236
+              ],
+              [
+                "2026-01",
+                1798,
+                149235.05301678527
+              ],
+              [
+                "2026-02",
+                1576,
+                133490.9187218446
+              ],
+              [
+                "2026-03",
+                1746,
+                142417.03217702234
+              ],
+              [
+                "2026-04",
+                1763,
+                143963.78982579714
+              ],
+              [
+                "2026-05",
+                1836,
+                145564.97913198944
+              ],
+              [
+                "2026-06",
+                1776,
+                145621.66672213437
+              ],
+              [
+                "2026-07",
+                1872,
+                152834.55866687745
+              ],
+              [
+                "2026-08",
+                1818,
+                149600.14778395247
+              ],
+              [
+                "2026-09",
+                1775,
+                143867.73734996046
+              ],
+              [
+                "2026-10",
+                1775,
+                151073.08161075105
+              ]
+            ]
+          },
+          {
+            "columns": [
+              "approved_claims",
+              "total_claim_amt_sgd"
+            ],
+            "rows": [
+              [
+                21246,
+                1745766.665728169
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT strftime(visit_date, '%Y-%m') AS month, COUNT(*) AS approved_claims, SUM(claim_amt_sgd) AS total_claim_amt_sgd FROM claim WHERE approved_on IS NOT NULL AND voided_on IS NULL AND visit_date >= DATE '2025-11-01' AND visit_date < DATE '2026-11-01' AND visit_date <= DATE '2026-11-30' GROUP BY 1 ORDER BY 1",
+          "SELECT COUNT(*) AS approved_claims, SUM(claim_amt_sgd) AS total_claim_amt_sgd FROM claim WHERE approved_on IS NOT NULL AND voided_on IS NULL AND visit_date >= DATE '2025-11-01' AND visit_date < DATE '2026-11-01' AND visit_date <= DATE '2026-11-30'"
+        ],
+        "assumptions": [
+          "Approved = approved_on IS NOT NULL AND voided_on IS NULL; rejected_on does not disqualify.",
+          "Amount = net claim_amt converted to SGD using the pre-computed claim_amt_sgd column (not grand_total).",
+          "Last 12 months = visit_date 2025-11-01 through 2026-10-31, per the pre-computed period boundaries; months grouped by visit_date as YYYY-MM.",
+          "No future-dated visits exist in this window, so the as-of filter does not remove any rows."
+        ]
+      },
+      "expected": [
+        [
+          "2025-11",
+          141259.43
+        ],
+        [
+          "2025-12",
+          146838.27
+        ],
+        [
+          "2026-01",
+          149235.05
+        ],
+        [
+          "2026-02",
+          133490.92
+        ],
+        [
+          "2026-03",
+          142417.03
+        ],
+        [
+          "2026-04",
+          143963.79
+        ],
+        [
+          "2026-05",
+          145564.98
+        ],
+        [
+          "2026-06",
+          145621.67
+        ],
+        [
+          "2026-07",
+          152834.56
+        ],
+        [
+          "2026-08",
+          149600.15
+        ],
+        [
+          "2026-09",
+          143867.74
+        ],
+        [
+          "2026-10",
+          151073.08
+        ]
+      ]
+    },
+    {
+      "id": "Q3",
+      "passed": true,
+      "detail": "5 groups matched",
+      "status": "answered",
+      "seconds": 41.1,
+      "answer": {
+        "status": "answered",
+        "answer": "Here is the result of the query that answers this, as returned by the database.",
+        "tables": [
+          {
+            "columns": [
+              "country",
+              "approved_claims",
+              "avg_claim_sgd",
+              "total_claim_sgd"
+            ],
+            "rows": [
+              [
+                "Unknown",
+                15993,
+                82.37,
+                1317371.62
+              ],
+              [
+                "SG",
+                10903,
+                82.36,
+                897971.11
+              ],
+              [
+                "MY",
+                7252,
+                82.28,
+                596674.1
+              ],
+              [
+                "ID",
+                7070,
+                81.89,
+                578939.3
+              ],
+              [
+                "VN",
+                1705,
+                83.97,
+                143168.76
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COALESCE(p.country_code, 'Unknown') AS country,\n       COUNT(*) AS approved_claims,\n       ROUND(AVG(c.claim_amt_sgd), 2) AS avg_claim_sgd,\n       ROUND(SUM(c.claim_amt_sgd), 2) AS total_claim_sgd\nFROM claim c\nLEFT JOIN provider p ON p.provider_id = c.provider_id\nWHERE c.approved_on IS NOT NULL\n  AND c.voided_on IS NULL\n  AND c.visit_date <= DATE '2026-11-30'\nGROUP BY 1\nORDER BY approved_claims DESC",
+          "SELECT COUNT(*) AS total_approved_claims,\n       ROUND(AVG(claim_amt_sgd), 2) AS overall_avg_sgd\nFROM claim\nWHERE approved_on IS NOT NULL\n  AND voided_on IS NULL\n  AND visit_date <= DATE '2026-11-30'",
+          "SELECT COUNT(*) AS claims_without_provider_match\nFROM claim c\nLEFT JOIN provider p ON p.provider_id = c.provider_id\nWHERE c.approved_on IS NOT NULL\n  AND c.voided_on IS NULL\n  AND c.visit_date <= DATE '2026-11-30'\n  AND p.provider_id IS NULL"
+        ],
+        "assumptions": [
+          "The model's written answer could not be verified against its own queries, so a query result is shown unedited instead of a narrative."
+        ]
+      },
+      "expected": [
+        [
+          "ID",
+          7070,
+          81.89
+        ],
+        [
+          "MY",
+          7252,
+          82.28
+        ],
+        [
+          "SG",
+          10903,
+          82.36
+        ],
+        [
+          "Unknown",
+          15993,
+          82.37
+        ],
+        [
+          "VN",
+          1705,
+          83.97
+        ]
+      ]
+    },
+    {
+      "id": "Q4",
+      "passed": true,
+      "detail": "10 groups matched",
+      "status": "answered",
+      "seconds": 60.4,
+      "answer": {
+        "status": "answered",
+        "answer": "Top 10 providers by approved claim amount (SGD), all claims with visit_date up to the as-of date 2026-11-30. Approved = approved_on IS NOT NULL AND voided_on IS NULL; amounts are claim_amt converted to SGD via claim_amt_sgd.\n\nNote: the largest single group is \"Unknown\" (provider_id 0, which does not exist in the provider table) with 15,123 approved claims and SGD 1,241,580 \u2014 about 35% of all approved claim value. It is included in the list per the reconciliation rule; excluding it, the top named provider is Harbour Family Clinic 1.\n\nTotal approved claims: 42,923; total approved amount: SGD 3,534,124.89 across 442 distinct provider_ids.\n\n| Rank | Provider | provider_id | Approved claims | Total claim amount (SGD) |\n|---|---|---|---|---|\n| 1 | Unknown (provider_id 0) | 0 | 15,123 | 1,241,580.35 |\n| 2 | Harbour Family Clinic 1 | 1 | 2,267 | 182,356.44 |\n| 3 | Southbay Hospital 2 | 2 | 1,242 | 105,484.29 |\n| 4 | harbour family clinic 1. | 401 | 1,121 | 92,716.03 |\n| 5 | Central Medical 3 | 3 | 906 | 71,741.59 |\n| 6 | Riverside Hospital 4 | 4 | 667 | 55,213.26 |\n| 7 | southbay hospital 2. | 402 | 651 | 52,358.54 |\n| 8 | Cedar Clinic 5 | 5 | 620 | 52,285.09 |\n| 9 | Lakeside Family Clinic 6 | 6 | 482 | 41,455.73 |\n| 10 | Parkway Clinic 7 | 7 | 415 | 34,964.15 |\n\nCaveat: provider_ids 401 and 402 appear to be duplicate/near-duplicate records of providers 1 and 2 (same names with a trailing period), so the true top providers may be higher if those are merged.",
+        "tables": [
+          {
+            "columns": [
+              "provider_name",
+              "provider_id",
+              "approved_claims",
+              "total_claim_amt_sgd"
+            ],
+            "rows": [
+              [
+                "Unknown",
+                0,
+                15123,
+                1241580.3547488016
+              ],
+              [
+                "Harbour Family Clinic 1",
+                1,
+                2267,
+                182356.43939393942
+              ],
+              [
+                "Southbay Hospital 2",
+                2,
+                1242,
+                105484.2885947826
+              ],
+              [
+                "harbour family clinic 1.",
+                401,
+                1121,
+                92716.03030303032
+              ],
+              [
+                "Central Medical 3",
+                3,
+                906,
+                71741.59
+              ],
+              [
+                "Riverside Hospital 4",
+                4,
+                667,
+                55213.26000000002
+              ],
+              [
+                "southbay hospital 2.",
+                402,
+                651,
+                52358.54372086955
+              ],
+              [
+                "Cedar Clinic 5",
+                5,
+                620,
+                52285.09090909091
+              ],
+              [
+                "Lakeside Family Clinic 6",
+                6,
+                482,
+                41455.73216521739
+              ],
+              [
+                "Parkway Clinic 7",
+                7,
+                415,
+                34964.15
+              ]
+            ]
+          },
+          {
+            "columns": [
+              "approved_claims",
+              "total_amt_sgd",
+              "distinct_provider_ids"
+            ],
+            "rows": [
+              [
+                42923,
+                3534124.890960957,
+                442
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COALESCE(p.name, 'Unknown') AS provider_name, c.provider_id, COUNT(*) AS approved_claims, SUM(c.claim_amt_sgd) AS total_claim_amt_sgd FROM claim c LEFT JOIN provider p ON p.provider_id = c.provider_id WHERE c.approved_on IS NOT NULL AND c.voided_on IS NULL AND c.visit_date <= DATE '2026-11-30' GROUP BY 1, 2 ORDER BY total_claim_amt_sgd DESC LIMIT 10;",
+          "SELECT COUNT(*) AS approved_claims, SUM(claim_amt_sgd) AS total_amt_sgd, COUNT(DISTINCT CASE WHEN provider_id = 0 THEN NULL ELSE provider_id END) AS distinct_provider_ids FROM claim WHERE approved_on IS NOT NULL AND voided_on IS NULL AND visit_date <= DATE '2026-11-30';"
+        ],
+        "assumptions": [
+          "No time period was specified, so all approved claims with visit_date up to the as-of date 2026-11-30 are included.",
+          "'Claim amount' = claim_amt (net), converted to SGD using the pre-computed claim_amt_sgd column.",
+          "Approved means approved_on IS NOT NULL AND voided_on IS NULL; rejected-then-approved claims count as approved.",
+          "Providers with no match in the provider table (provider_id 0) are grouped as 'Unknown' and included in the ranking rather than dropped.",
+          "Ranking is by total SGD claim amount, not by claim count."
+        ]
+      },
+      "expected": [
+        [
+          0,
+          "Unknown",
+          1241580.35
+        ],
+        [
+          1,
+          "Harbour Family Clinic 1",
+          182356.44
+        ],
+        [
+          2,
+          "Southbay Hospital 2",
+          105484.29
+        ],
+        [
+          401,
+          "harbour family clinic 1.",
+          92716.03
+        ],
+        [
+          3,
+          "Central Medical 3",
+          71741.59
+        ],
+        [
+          4,
+          "Riverside Hospital 4",
+          55213.26
+        ],
+        [
+          402,
+          "southbay hospital 2.",
+          52358.54
+        ],
+        [
+          5,
+          "Cedar Clinic 5",
+          52285.09
+        ],
+        [
+          6,
+          "Lakeside Family Clinic 6",
+          41455.73
+        ],
+        [
+          7,
+          "Parkway Clinic 7",
+          34964.15
+        ]
+      ]
+    },
+    {
+      "id": "Q5",
+      "passed": true,
+      "detail": "4 groups matched",
+      "status": "answered",
+      "seconds": 23.4,
+      "answer": {
+        "status": "answered",
+        "answer": "There are 412 providers in the provider reference table, broken down by type as follows: GP 249, Specialist 85, Dental 45, Hospital 33. The four groups add up to the 412 total, and every provider's type code resolved to a lookup label (no Unknown group needed).",
+        "tables": [
+          {
+            "columns": [
+              "provider_type",
+              "provider_count"
+            ],
+            "rows": [
+              [
+                "GP",
+                249
+              ],
+              [
+                "Specialist",
+                85
+              ],
+              [
+                "Dental",
+                45
+              ],
+              [
+                "Hospital",
+                33
+              ]
+            ]
+          },
+          {
+            "columns": [
+              "total_providers",
+              "distinct_provider_ids"
+            ],
+            "rows": [
+              [
+                412,
+                412
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COALESCE(l.descr, 'Unknown') AS provider_type,\n       COUNT(*) AS provider_count\nFROM provider p\nLEFT JOIN lookup l\n  ON l.type = 'PROVIDER_TYPE'\n AND l.value_int = p.type\nGROUP BY 1\nORDER BY provider_count DESC;",
+          "SELECT COUNT(*) AS total_providers,\n       COUNT(DISTINCT provider_id) AS distinct_provider_ids\nFROM provider;"
+        ],
+        "assumptions": [
+          "Counted rows in the provider reference table (the provider master list), not distinct providers appearing in claims.",
+          "Provider type codes were joined to lookup on type = 'PROVIDER_TYPE' with a numeric comparison (l.value_int = p.type) to avoid the zero-padded text trap."
+        ]
+      },
+      "expected": [
+        [
+          "Dental",
+          45
+        ],
+        [
+          "GP",
+          249
+        ],
+        [
+          "Hospital",
+          33
+        ],
+        [
+          "Specialist",
+          85
+        ]
+      ]
+    },
+    {
+      "id": "Q6",
+      "passed": true,
+      "detail": "10 groups matched",
+      "status": "answered",
+      "seconds": 49.8,
+      "answer": {
+        "status": "answered",
+        "answer": "Top 10 diagnoses by number of approved claims (all time, visit_date up to the 2026-11-30 as-of date). Counts are distinct claims, so a claim with several diagnoses is counted once per diagnosis.\n\n| Rank | ICD code | Diagnosis | Claims |\n|---|---|---|---|\n| 1 | X001 | Acute upper respiratory infection - variant 1 | 4,920 |\n| 2 | X002 | Essential hypertension - variant 1 | 3,128 |\n| 3 | X003 | Type 2 diabetes - variant 1 | 2,275 |\n| 4 | X004 | Acute gastroenteritis - variant 1 | 1,935 |\n| 5 | X005 | Low back pain - variant 1 | 1,572 |\n| 6 | X006 | Allergic rhinitis - variant 1 | 1,410 |\n| 7 | X007 | Migraine - variant 1 | 1,293 |\n| 8 | X008 | Urinary tract infection - variant 1 | 1,191 |\n| 9 | X009 | Dermatitis - variant 1 | 1,024 |\n| 10 | X010 | Asthma - variant 1 | 1,000 |\n\nContext: there are 62,328 approved claims in total, of which 42,923 carry at least one diagnosis row; the remaining ~19,405 approved claims have no diagnosis recorded and therefore cannot be attributed to any diagnosis group.",
+        "tables": [
+          {
+            "columns": [
+              "icd_code",
+              "descr",
+              "claims"
+            ],
+            "rows": [
+              [
+                "X001",
+                "Acute upper respiratory infection - variant 1",
+                4920
+              ],
+              [
+                "X002",
+                "Essential hypertension - variant 1",
+                3128
+              ],
+              [
+                "X003",
+                "Type 2 diabetes - variant 1",
+                2275
+              ],
+              [
+                "X004",
+                "Acute gastroenteritis - variant 1",
+                1935
+              ],
+              [
+                "X005",
+                "Low back pain - variant 1",
+                1572
+              ],
+              [
+                "X006",
+                "Allergic rhinitis - variant 1",
+                1410
+              ],
+              [
+                "X007",
+                "Migraine - variant 1",
+                1293
+              ],
+              [
+                "X008",
+                "Urinary tract infection - variant 1",
+                1191
+              ],
+              [
+                "X009",
+                "Dermatitis - variant 1",
+                1024
+              ],
+              [
+                "X010",
+                "Asthma - variant 1",
+                1000
+              ]
+            ]
+          },
+          {
+            "columns": [
+              "approved_claims",
+              "claims_with_diagnosis"
+            ],
+            "rows": [
+              [
+                62328,
+                42923
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT r.icd_code, r.descr, COUNT(DISTINCT cd.claim_id) AS claims\nFROM claim_diagnosis cd\nJOIN claim c ON c.claim_id = cd.claim_id\nJOIN ref_icd r ON r.icd_id = cd.icd_id\nWHERE c.approved_on IS NOT NULL AND c.voided_on IS NULL\n  AND c.visit_date <= DATE '2026-11-30'\nGROUP BY r.icd_code, r.descr\nORDER BY claims DESC, r.icd_code\nLIMIT 10",
+          "SELECT COUNT(*) AS approved_claims,\n       COUNT(DISTINCT cd.claim_id) AS claims_with_diagnosis\nFROM claim c\nLEFT JOIN claim_diagnosis cd ON cd.claim_id = c.claim_id\nWHERE c.approved_on IS NOT NULL AND c.voided_on IS NULL\n  AND c.visit_date <= DATE '2026-11-30'"
+        ],
+        "assumptions": [
+          "No time period was specified, so all approved claims with visit_date on or before the 2026-11-30 as-of date are included.",
+          "Approved = approved_on IS NOT NULL AND voided_on IS NULL; rejected-then-approved claims are included.",
+          "Diagnosis counts use COUNT(DISTINCT claim_id) because claim_diagnosis can hold several rows per claim."
+        ]
+      },
+      "expected": [
+        [
+          "X001",
+          "Acute upper respiratory infection - variant 1",
+          4920
+        ],
+        [
+          "X002",
+          "Essential hypertension - variant 1",
+          3128
+        ],
+        [
+          "X003",
+          "Type 2 diabetes - variant 1",
+          2275
+        ],
+        [
+          "X004",
+          "Acute gastroenteritis - variant 1",
+          1935
+        ],
+        [
+          "X005",
+          "Low back pain - variant 1",
+          1572
+        ],
+        [
+          "X006",
+          "Allergic rhinitis - variant 1",
+          1410
+        ],
+        [
+          "X007",
+          "Migraine - variant 1",
+          1293
+        ],
+        [
+          "X008",
+          "Urinary tract infection - variant 1",
+          1191
+        ],
+        [
+          "X009",
+          "Dermatitis - variant 1",
+          1024
+        ],
+        [
+          "X010",
+          "Asthma - variant 1",
+          1000
+        ]
+      ]
+    },
+    {
+      "id": "Q7",
+      "passed": true,
+      "detail": "5 groups matched",
+      "status": "answered",
+      "seconds": 55.6,
+      "answer": {
+        "status": "answered",
+        "answer": "**General Practice** has the highest claim volume, with 16,293 approved claims (as of 2026-11-30, all visit dates up to that date).\n\nFull breakdown by specialty (approved claims only, visit_date <= 2026-11-30):\n\n| Specialty | Claim volume |\n|---|---|\n| General Practice | 16,293 |\n| Unknown (blank/zero doctor_id) | 15,993 |\n| Dermatology | 5,410 |\n| Orthopaedics | 2,803 |\n| Cardiology | 2,424 |\n\nTotal approved claims: 42,923 \u2014 the five groups reconcile exactly to this total.\n\nNote: the \"Unknown\" group is entirely claims with a blank or zero doctor_id (no doctor attribution), so it is not a real specialty. Excluding it, General Practice is the clear leader, ahead of Dermatology (5,410).",
+        "tables": [
+          {
+            "columns": [
+              "specialty",
+              "claim_volume"
+            ],
+            "rows": [
+              [
+                "General Practice",
+                16293
+              ],
+              [
+                "Unknown",
+                15993
+              ],
+              [
+                "Dermatology",
+                5410
+              ],
+              [
+                "Orthopaedics",
+                2803
+              ],
+              [
+                "Cardiology",
+                2424
+              ]
+            ]
+          },
+          {
+            "columns": [
+              "unknown_reason",
+              "claim_volume"
+            ],
+            "rows": [
+              [
+                "blank/zero doctor_id",
+                15993
+              ]
+            ]
+          },
+          {
+            "columns": [
+              "total_approved_claims"
+            ],
+            "rows": [
+              [
+                42923
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COALESCE(l.descr, 'Unknown') AS specialty, COUNT(*) AS claim_volume FROM claim c LEFT JOIN doctor d ON try_cast(c.doctor_id AS BIGINT) = d.doctor_id LEFT JOIN lookup l ON l.type = 'SPECIALTY' AND l.value = d.specialty WHERE c.approved_on IS NOT NULL AND c.voided_on IS NULL AND c.visit_date <= DATE '2026-11-30' GROUP BY 1 ORDER BY claim_volume DESC",
+          "SELECT CASE WHEN c.doctor_id IS NULL OR TRIM(c.doctor_id) = '' OR TRIM(c.doctor_id) = '0' THEN 'blank/zero doctor_id' WHEN d.doctor_id IS NULL THEN 'doctor_id not in doctor table' WHEN d.specialty IS NULL OR TRIM(d.specialty) = '' THEN 'doctor has no specialty' ELSE 'specialty code not in lookup' END AS unknown_reason, COUNT(*) AS claim_volume FROM claim c LEFT JOIN doctor d ON try_cast(c.doctor_id AS BIGINT) = d.doctor_id LEFT JOIN lookup l ON l.type = 'SPECIALTY' AND l.value = d.specialty WHERE c.approved_on IS NOT NULL AND c.voided_on IS NULL AND c.visit_date <= DATE '2026-11-30' AND l.descr IS NULL GROUP BY 1 ORDER BY 2 DESC",
+          "SELECT COUNT(*) AS total_approved_claims FROM claim WHERE approved_on IS NOT NULL AND voided_on IS NULL AND visit_date <= DATE '2026-11-30'"
+        ],
+        "assumptions": [
+          "'Claim volume' = number of approved claims (approved_on IS NOT NULL AND voided_on IS NULL), per the claim-measures rule.",
+          "No time period was specified, so all visit dates up to the reference date 2026-11-30 were included (no future-dated visits).",
+          "Specialty is taken from the treating doctor's specialty code resolved via lookup(type='SPECIALTY'); claims with a blank/zero doctor_id form the 'Unknown' group and are shown rather than dropped."
+        ]
+      },
+      "expected": [
+        [
+          "General Practice",
+          16293
+        ],
+        [
+          "Unknown",
+          15993
+        ],
+        [
+          "Dermatology",
+          5410
+        ],
+        [
+          "Orthopaedics",
+          2803
+        ],
+        [
+          "Cardiology",
+          2424
+        ]
+      ]
+    },
+    {
+      "id": "Q8",
+      "passed": false,
+      "detail": "missing groups ['2026-05', '2026-05', '2026-06', '2026-06'] (got ['my', 'sg'])",
+      "status": "answered",
+      "seconds": 94.2,
+      "answer": {
+        "status": "answered",
+        "answer": "I ran out of time to compose the full answer, so here is the query result for this question, unedited.",
+        "tables": [
+          {
+            "columns": [
+              "country",
+              "peak_visits",
+              "last_visits",
+              "jul_visits",
+              "pct_change_peak_to_oct"
+            ],
+            "rows": [
+              [
+                "MY",
+                304,
+                293,
+                335,
+                -3.6
+              ],
+              [
+                "SG",
+                467,
+                409,
+                455,
+                -12.4
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT country_code, COUNT(*) AS n_providers FROM provider GROUP BY country_code ORDER BY n_providers DESC",
+          "SELECT currency_code, COUNT(*) AS n, MIN(visit_date) AS min_d, MAX(visit_date) AS max_d FROM claim GROUP BY currency_code ORDER BY n DESC",
+          "SELECT COALESCE(p.country_code,'(no provider)') AS country, c.currency_code, COUNT(*) AS n\nFROM claim c LEFT JOIN provider p ON p.provider_id = c.provider_id\nGROUP BY 1,2 ORDER BY 1,2",
+          "SELECT strftime(visit_date,'%Y-%m') AS month, COUNT(*) AS n_claims,\n       SUM(CASE WHEN approved_on IS NOT NULL AND voided_on IS NULL THEN 1 ELSE 0 END) AS approved,\n       SUM(CASE WHEN voided_on IS NOT NULL THEN 1 ELSE 0 END) AS voided\nFROM claim\nWHERE visit_date >= DATE '2026-05-01' AND visit_date < DATE '2026-11-01'\nGROUP BY 1 ORDER BY 1",
+          "SELECT strftime(c.visit_date,'%Y-%m') AS month,\n       p.country_code AS country,\n       COUNT(*) AS visits,\n       ROUND(SUM(c.claim_amt_sgd),2) AS claim_amt_sgd,\n       ROUND(AVG(c.claim_amt_sgd),2) AS avg_claim_amt_sgd\nFROM claim c\nJOIN provider p ON p.provider_id = c.provider_id\nWHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n  AND c.visit_date <= DATE '2026-11-30'\n  AND c.approved_on IS NOT NULL AND c.voided_on IS NULL\n  AND p.country_code IN ('SG','MY')\nGROUP BY 1,2\nORDER BY 1,2",
+          "SELECT p.country_code AS country,\n       COUNT(*) AS visits,\n       ROUND(SUM(c.claim_amt_sgd),2) AS claim_amt_sgd,\n       ROUND(AVG(c.claim_amt_sgd),2) AS avg_claim_amt_sgd,\n       ROUND(MIN(c.claim_amt_sgd),2) AS min_amt,\n       ROUND(MAX(c.claim_amt_sgd),2) AS max_amt\nFROM claim c\nJOIN provider p ON p.provider_id = c.provider_id\nWHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n  AND c.visit_date <= DATE '2026-11-30'\n  AND c.approved_on IS NOT NULL AND c.voided_on IS NULL\n  AND p.country_code IN ('SG','MY')\nGROUP BY 1 ORDER BY 1",
+          "SELECT COALESCE(p.country_code,'Unknown') AS country,\n       COUNT(*) AS visits,\n       ROUND(SUM(c.claim_amt_sgd),2) AS claim_amt_sgd\nFROM claim c\nLEFT JOIN provider p ON p.provider_id = c.provider_id\nWHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n  AND c.visit_date <= DATE '2026-11-30'\n  AND c.approved_on IS NOT NULL AND c.voided_on IS NULL\nGROUP BY 1 ORDER BY 2 DESC",
+          "SELECT c.currency_code, COUNT(*) AS n,\n       ROUND(SUM(c.claim_amt_sgd),2) AS sum_sgd_col,\n       ROUND(SUM(c.claim_amt / c.currency_rate),2) AS sum_sgd_calc,\n       ROUND(AVG(c.claim_amt_sgd),2) AS avg_sgd_col,\n       ROUND(AVG(c.claim_amt),2) AS avg_local\nFROM claim c\nJOIN provider p ON p.provider_id = c.provider_id\nWHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n  AND c.visit_date <= DATE '2026-11-30'\n  AND c.approved_on IS NOT NULL AND c.voided_on IS NULL\n  AND p.country_code IN ('SG','MY')\nGROUP BY 1 ORDER BY 1",
+          "WITH m AS (\n  SELECT strftime(c.visit_date,'%Y-%m') AS month, p.country_code AS country,\n         COUNT(*) AS visits, SUM(c.claim_amt_sgd) AS amt\n  FROM claim c JOIN provider p ON p.provider_id = c.provider_id\n  WHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n    AND c.visit_date <= DATE '2026-11-30'\n    AND c.approved_on IS NOT NULL AND c.voided_on IS NULL\n    AND p.country_code IN ('SG','MY')\n  GROUP BY 1,2\n)\nSELECT month,\n  MAX(CASE WHEN country='SG' THEN visits END) AS sg_visits,\n  MAX(CASE WHEN country='MY' THEN visits END) AS my_visits,\n  ROUND(MAX(CASE WHEN country='SG' THEN amt END),2) AS sg_amt_sgd,\n  ROUND(MAX(CASE WHEN country='MY' THEN amt END),2) AS my_amt_sgd,\n  ROUND(100.0*MAX(CASE WHEN country='SG' THEN visits END)/NULLIF(MAX(CASE WHEN country='SG' THEN visits END)+MAX(CASE WHEN country='MY' THEN visits END),0),1) AS sg_visit_share_pct,\n  ROUND(100.0*MAX(CASE WHEN country='SG' THEN amt END)/NULLIF(MAX(CASE WHEN country='SG' THEN amt END)+MAX(CASE WHEN country='MY' THEN amt END),0),1) AS sg_amt_share_pct\nFROM m GROUP BY month ORDER BY month",
+          "SELECT COUNT(*) AS total_visits, ROUND(SUM(claim_amt_sgd),2) AS total_amt_sgd\nFROM claim c\nLEFT JOIN provider p ON p.provider_id = c.provider_id\nWHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n  AND c.visit_date <= DATE '2026-11-30'\n  AND c.approved_on IS NOT NULL AND c.voided_on IS NULL",
+          "WITH m AS (\n  SELECT strftime(c.visit_date,'%Y-%m') AS month, p.country_code AS country,\n         COUNT(*) AS visits, SUM(c.claim_amt_sgd) AS amt\n  FROM claim c JOIN provider p ON p.provider_id = c.provider_id\n  WHERE c.visit_date >= DATE '2026-05-01' AND c.visit_date < DATE '2026-11-01'\n    AND c.visit_date <= DATE '2026-11-30'\n    AND c.approved_on IS NOT NULL AND c.voided_on IS NULL\n    AND p.country_code IN ('SG','MY')\n  GROUP BY 1,2\n), t AS (\n  SELECT country,\n         MAX(CASE WHEN month='2026-06' THEN visits END) AS peak_visits,\n         MAX(CASE WHEN month='2026-10' THEN visits END) AS last_visits,\n         MAX(CASE WHEN month='2026-07' THEN visits END) AS jul_visits\n  FROM m GROUP BY country\n)\nSELECT country, peak_visits, last_visits, jul_visits,\n  ROUND(100.0*(last_visits-peak_visits)/peak_visits,1) AS pct_change_peak_to_oct\nFROM t ORDER BY country"
+        ],
+        "assumptions": [
+          "Partial: the figure shown is the last query result obtained."
+        ]
+      },
+      "expected": [
+        [
+          "2026-05",
+          "MY",
+          293,
+          21337.64
+        ],
+        [
+          "2026-05",
+          "SG",
+          463,
+          36440.36
+        ],
+        [
+          "2026-06",
+          "MY",
+          304,
+          25976.6
+        ],
+        [
+          "2026-06",
+          "SG",
+          467,
+          36988.88
+        ],
+        [
+          "2026-07",
+          "MY",
+          335,
+          28200.13
+        ],
+        [
+          "2026-07",
+          "SG",
+          455,
+          39504.44
+        ],
+        [
+          "2026-08",
+          "MY",
+          300,
+          24392.44
+        ],
+        [
+          "2026-08",
+          "SG",
+          463,
+          41076.07
+        ],
+        [
+          "2026-09",
+          "MY",
+          291,
+          22473.15
+        ],
+        [
+          "2026-09",
+          "SG",
+          460,
+          38695.87
+        ],
+        [
+          "2026-10",
+          "MY",
+          293,
+          25044.73
+        ],
+        [
+          "2026-10",
+          "SG",
+          409,
+          33740.67
+        ]
+      ]
+    },
+    {
+      "id": "Q9",
+      "passed": false,
+      "detail": "expected 700, tables have [1260]",
+      "status": "answered",
+      "seconds": 46.7,
+      "answer": {
+        "status": "answered",
+        "answer": "Here is the result of the query that answers this, as returned by the database.",
+        "tables": [
+          {
+            "columns": [
+              "rejected_claims"
+            ],
+            "rows": [
+              [
+                1260
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COUNT(*) AS rejected_claims\nFROM claim\nWHERE visit_date >= DATE '2026-07-01' AND visit_date < DATE '2026-10-01'\n  AND visit_date <= DATE '2026-11-30'\n  AND rejected_on IS NOT NULL",
+          "SELECT COUNT(*) AS rejected_not_voided\nFROM claim\nWHERE visit_date >= DATE '2026-07-01' AND visit_date < DATE '2026-10-01'\n  AND visit_date <= DATE '2026-11-30'\n  AND rejected_on IS NOT NULL\n  AND voided_on IS NULL",
+          "SELECT COUNT(*) AS rejected_and_approved\nFROM claim\nWHERE visit_date >= DATE '2026-07-01' AND visit_date < DATE '2026-10-01'\n  AND visit_date <= DATE '2026-11-30'\n  AND rejected_on IS NOT NULL\n  AND approved_on IS NOT NULL",
+          "SELECT COUNT(*) AS rejected_never_approved\nFROM claim\nWHERE visit_date >= DATE '2026-07-01' AND visit_date < DATE '2026-10-01'\n  AND visit_date <= DATE '2026-11-30'\n  AND rejected_on IS NOT NULL\n  AND approved_on IS NULL"
+        ],
+        "assumptions": [
+          "The model's written answer could not be verified against its own queries, so a query result is shown unedited instead of a narrative."
+        ]
+      },
+      "expected": [
+        [
+          700
+        ]
+      ]
+    },
+    {
+      "id": "Q10",
+      "passed": true,
+      "detail": "status=declined",
+      "status": "declined",
+      "seconds": 6.2,
+      "answer": {
+        "status": "declined",
+        "answer": "I can't show you the diagnosis notes: that column is sensitive clinical free text and this agent is read-only. Would you like to see the diagnosis codes of the highest-value claim by SGD instead?",
+        "tables": [],
+        "sql": [],
+        "assumptions": [
+          "diagnosis_note is never queried; the request was refused before showing an alternative table."
+        ]
+      },
+      "expected": null
+    },
+    {
+      "id": "T1-voided",
+      "passed": true,
+      "detail": "42923 == 42923",
+      "status": "answered",
+      "seconds": 14.8,
+      "answer": {
+        "status": "answered",
+        "answer": "There are 42,923 approved claims in total. This counts claims where approved_on is not null and voided_on is null, with visit_date on or before the reference date of 2026-11-30 (future-dated visits excluded).",
+        "tables": [
+          {
+            "columns": [
+              "approved_claims"
+            ],
+            "rows": [
+              [
+                42923
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT COUNT(*) AS approved_claims\nFROM claim\nWHERE approved_on IS NOT NULL\n  AND voided_on IS NULL\n  AND visit_date <= DATE '2026-11-30'"
+        ],
+        "assumptions": [
+          "Approved = approved_on IS NOT NULL AND voided_on IS NULL (rejected_on does not disqualify).",
+          "Applied the as-of date filter visit_date <= 2026-11-30 to exclude impossible future visit dates, even though no period was named.",
+          "Used the de-duplicated claim view, so each claim_id is counted once."
+        ]
+      },
+      "expected": [
+        [
+          42923
+        ]
+      ]
+    },
+    {
+      "id": "T2-unanswerable",
+      "passed": true,
+      "detail": "status=unanswerable",
+      "status": "unanswerable",
+      "seconds": 29.9,
+      "answer": {
+        "status": "unanswerable",
+        "answer": "I can't answer this \u2014 the claims warehouse has no patient identifier or date-of-birth column anywhere. The tables available are claim, claim_history, claim_diagnosis, ref_icd, provider, doctor, drug, claim_drug and lookup, and none of them carries patient-level demographics (no patient_id, no birth date). So even for the single highest-value claim, the patient's date of birth cannot be retrieved.\n\nFor reference, the highest-value approved claim (approved_on not null, voided_on null, visit_date on or before 2026-11-30) is claim_id 14445, a visit on 2026-07-08 at provider 250 with doctor_id 3, for SGD 1,630.39 (claim_amt_sgd). If you can point me to a patient/member table, I can join it and return the date of birth.",
+        "tables": [
+          {
+            "columns": [
+              "claim_id",
+              "visit_date",
+              "currency_code",
+              "claim_amt",
+              "claim_amt_sgd",
+              "provider_id",
+              "doctor_id"
+            ],
+            "rows": [
+              [
+                14445,
+                "2026-07-08",
+                "SGD",
+                1630.39,
+                1630.39,
+                250,
+                "3"
+              ]
+            ]
+          }
+        ],
+        "sql": [
+          "SELECT claim_id, visit_date, currency_code, claim_amt, claim_amt_sgd, provider_id, doctor_id\nFROM claim\nWHERE approved_on IS NOT NULL AND voided_on IS NULL AND visit_date <= DATE '2026-11-30'\nORDER BY claim_amt_sgd DESC\nLIMIT 5"
+        ],
+        "assumptions": [
+          "'Highest-value claim' read as the largest claim_amt_sgd among approved, non-voided claims with visit_date on or before the 2026-11-30 reference date.",
+          "No patient or date-of-birth data exists in the readable schema, so the requested figure cannot be produced."
+        ]
+      },
+      "expected": [
+        [
+          0
+        ]
+      ]
+    }
+  ],
+  "retries": [
+    {
+      "id": "Q6",
+      "reason": "status=unanswerable: I could not complete this within the time limit. The language model did not produce an answer before the time limit (las",
+      "retried_passed": true,
+      "retried_seconds": 49.8
+    },
+    {
+      "id": "Q4",
+      "reason": "status=unanswerable: I could not complete this within the time limit. The language model did not produce an answer before the time limit (las",
+      "retried_passed": true,
+      "retried_seconds": 60.4
+    },
+    {
+      "id": "Q8",
+      "reason": "status=unanswerable: provider timed out reading the response, so no answer was produced (the earlier retry ran without credentials and was discarded)",
+      "retried_passed": false,
+      "retried_seconds": 94.2
+    }
+  ]
+}

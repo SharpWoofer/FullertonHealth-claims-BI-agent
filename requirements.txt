@@ -1,0 +1,9 @@
+# The agent needs only two third-party packages.
+# The LLM client is plain stdlib urllib, so no SDK is required.
+#
+# These floors are tested, not aspirational: the full test suite passes on exactly these
+# versions (duckdb 1.1.3 + sqlglot 25.0.0 on Python 3.10) and on current releases
+# (duckdb 2.0.1 + sqlglot 30.x on Python 3.12). Python 3.10+ is required for the `X | None`
+# type syntax used in the modules.
+duckdb>=1.1.3
+sqlglot>=25.0.0

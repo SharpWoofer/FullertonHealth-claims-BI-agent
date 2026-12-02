@@ -1,0 +1,114 @@
+[
+  {
+    "model": "nvidia_nemotron-3.5-lightning-30b-a3b",
+    "id": "Q5",
+    "recorded_v1": false,
+    "recorded_v2": true,
+    "trials": {
+      "v1": [
+        false,
+        false
+      ],
+      "v2": [
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "model": "nvidia_nemotron-3.5-lightning-30b-a3b",
+    "id": "T2-unanswerable",
+    "recorded_v1": false,
+    "recorded_v2": true,
+    "trials": {
+      "v1": [
+        true,
+        true
+      ],
+      "v2": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "model": "stepfun-ai_step-5-preview",
+    "id": "Q4",
+    "recorded_v1": false,
+    "recorded_v2": true,
+    "trials": {
+      "v1": [
+        false,
+        false
+      ],
+      "v2": [
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "model": "stepfun-ai_step-5-preview",
+    "id": "Q7",
+    "recorded_v1": false,
+    "recorded_v2": true,
+    "trials": {
+      "v1": [
+        false,
+        false
+      ],
+      "v2": [
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "model": "stepfun-ai_step-5-preview",
+    "id": "Q9",
+    "recorded_v1": true,
+    "recorded_v2": false,
+    "trials": {
+      "v1": [
+        false,
+        false
+      ],
+      "v2": [
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "model": "nvidia_nemotron-3-ultra-550b-a55b",
+    "id": "Q2",
+    "recorded_v1": false,
+    "recorded_v2": true,
+    "trials": {
+      "v1": [
+        false,
+        false
+      ],
+      "v2": [
+        false,
+        false
+      ]
+    }
+  },
+  {
+    "model": "nvidia_nemotron-3-ultra-550b-a55b",
+    "id": "Q5",
+    "recorded_v1": false,
+    "recorded_v2": true,
+    "trials": {
+      "v1": [
+        false,
+        false
+      ],
+      "v2": [
+        false,
+        false
+      ]
+    }
+  }
+]

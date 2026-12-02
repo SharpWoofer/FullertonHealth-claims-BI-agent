@@ -1,0 +1,151 @@
+icd_id,icd_code,descr
+1,X001,Acute upper respiratory infection - variant 1
+2,X002,Essential hypertension - variant 1
+3,X003,Type 2 diabetes - variant 1
+4,X004,Acute gastroenteritis - variant 1
+5,X005,Low back pain - variant 1
+6,X006,Allergic rhinitis - variant 1
+7,X007,Migraine - variant 1
+8,X008,Urinary tract infection - variant 1
+9,X009,Dermatitis - variant 1
+10,X010,Asthma - variant 1
+11,X011,Hyperlipidaemia - variant 1
+12,X012,Anxiety disorder - variant 1
+13,X013,Sprain of ankle - variant 1
+14,X014,Conjunctivitis - variant 1
+15,X015,Tonsillitis - variant 1
+16,X016,Acute upper respiratory infection - variant 2
+17,X017,Essential hypertension - variant 2
+18,X018,Type 2 diabetes - variant 2
+19,X019,Acute gastroenteritis - variant 2
+20,X020,Low back pain - variant 2
+21,X021,Allergic rhinitis - variant 2
+22,X022,Migraine - variant 2
+23,X023,Urinary tract infection - variant 2
+24,X024,Dermatitis - variant 2
+25,X025,Asthma - variant 2
+26,X026,Hyperlipidaemia - variant 2
+27,X027,Anxiety disorder - variant 2
+28,X028,Sprain of ankle - variant 2
+29,X029,Conjunctivitis - variant 2
+30,X030,Tonsillitis - variant 2
+31,X031,Acute upper respiratory infection - variant 3
+32,X032,Essential hypertension - variant 3
+33,X033,Type 2 diabetes - variant 3
+34,X034,Acute gastroenteritis - variant 3
+35,X035,Low back pain - variant 3
+36,X036,Allergic rhinitis - variant 3
+37,X037,Migraine - variant 3
+38,X038,Urinary tract infection - variant 3
+39,X039,Dermatitis - variant 3
+40,X040,Asthma - variant 3
+41,X041,Hyperlipidaemia - variant 3
+42,X042,Anxiety disorder - variant 3
+43,X043,Sprain of ankle - variant 3
+44,X044,Conjunctivitis - variant 3
+45,X045,Tonsillitis - variant 3
+46,X046,Acute upper respiratory infection - variant 4
+47,X047,Essential hypertension - variant 4
+48,X048,Type 2 diabetes - variant 4
+49,X049,Acute gastroenteritis - variant 4
+50,X050,Low back pain - variant 4
+51,X051,Allergic rhinitis - variant 4
+52,X052,Migraine - variant 4
+53,X053,Urinary tract infection - variant 4
+54,X054,Dermatitis - variant 4
+55,X055,Asthma - variant 4
+56,X056,Hyperlipidaemia - variant 4
+57,X057,Anxiety disorder - variant 4
+58,X058,Sprain of ankle - variant 4
+59,X059,Conjunctivitis - variant 4
+60,X060,Tonsillitis - variant 4
+61,X061,Acute upper respiratory infection - variant 5
+62,X062,Essential hypertension - variant 5
+63,X063,Type 2 diabetes - variant 5
+64,X064,Acute gastroenteritis - variant 5
+65,X065,Low back pain - variant 5
+66,X066,Allergic rhinitis - variant 5
+67,X067,Migraine - variant 5
+68,X068,Urinary tract infection - variant 5
+69,X069,Dermatitis - variant 5
+70,X070,Asthma - variant 5
+71,X071,Hyperlipidaemia - variant 5
+72,X072,Anxiety disorder - variant 5
+73,X073,Sprain of ankle - variant 5
+74,X074,Conjunctivitis - variant 5
+75,X075,Tonsillitis - variant 5
+76,X076,Acute upper respiratory infection - variant 6
+77,X077,Essential hypertension - variant 6
+78,X078,Type 2 diabetes - variant 6
+79,X079,Acute gastroenteritis - variant 6
+80,X080,Low back pain - variant 6
+81,X081,Allergic rhinitis - variant 6
+82,X082,Migraine - variant 6
+83,X083,Urinary tract infection - variant 6
+84,X084,Dermatitis - variant 6
+85,X085,Asthma - variant 6
+86,X086,Hyperlipidaemia - variant 6
+87,X087,Anxiety disorder - variant 6
+88,X088,Sprain of ankle - variant 6
+89,X089,Conjunctivitis - variant 6
+90,X090,Tonsillitis - variant 6
+91,X091,Acute upper respiratory infection - variant 7
+92,X092,Essential hypertension - variant 7
+93,X093,Type 2 diabetes - variant 7
+94,X094,Acute gastroenteritis - variant 7
+95,X095,Low back pain - variant 7
+96,X096,Allergic rhinitis - variant 7
+97,X097,Migraine - variant 7
+98,X098,Urinary tract infection - variant 7
+99,X099,Dermatitis - variant 7
+100,X100,Asthma - variant 7
+101,X101,Hyperlipidaemia - variant 7
+102,X102,Anxiety disorder - variant 7
+103,X103,Sprain of ankle - variant 7
+104,X104,Conjunctivitis - variant 7
+105,X105,Tonsillitis - variant 7
+106,X106,Acute upper respiratory infection - variant 8
+107,X107,Essential hypertension - variant 8
+108,X108,Type 2 diabetes - variant 8
+109,X109,Acute gastroenteritis - variant 8
+110,X110,Low back pain - variant 8
+111,X111,Allergic rhinitis - variant 8
+112,X112,Migraine - variant 8
+113,X113,Urinary tract infection - variant 8
+114,X114,Dermatitis - variant 8
+115,X115,Asthma - variant 8
+116,X116,Hyperlipidaemia - variant 8
+117,X117,Anxiety disorder - variant 8
+118,X118,Sprain of ankle - variant 8
+119,X119,Conjunctivitis - variant 8
+120,X120,Tonsillitis - variant 8
+121,X121,Acute upper respiratory infection - variant 9
+122,X122,Essential hypertension - variant 9
+123,X123,Type 2 diabetes - variant 9
+124,X124,Acute gastroenteritis - variant 9
+125,X125,Low back pain - variant 9
+126,X126,Allergic rhinitis - variant 9
+127,X127,Migraine - variant 9
+128,X128,Urinary tract infection - variant 9
+129,X129,Dermatitis - variant 9
+130,X130,Asthma - variant 9
+131,X131,Hyperlipidaemia - variant 9
+132,X132,Anxiety disorder - variant 9
+133,X133,Sprain of ankle - variant 9
+134,X134,Conjunctivitis - variant 9
+135,X135,Tonsillitis - variant 9
+136,X136,Acute upper respiratory infection - variant 10
+137,X137,Essential hypertension - variant 10
+138,X138,Type 2 diabetes - variant 10
+139,X139,Acute gastroenteritis - variant 10
+140,X140,Low back pain - variant 10
+141,X141,Allergic rhinitis - variant 10
+142,X142,Migraine - variant 10
+143,X143,Urinary tract infection - variant 10
+144,X144,Dermatitis - variant 10
+145,X145,Asthma - variant 10
+146,X146,Hyperlipidaemia - variant 10
+147,X147,Anxiety disorder - variant 10
+148,X148,Sprain of ankle - variant 10
+149,X149,Conjunctivitis - variant 10
+150,X150,Tonsillitis - variant 10

@@ -1,0 +1,14 @@
+# secrets and local config
+.env
+.env.test
+*.env.local
+
+# runtime artefacts
+trace.jsonl
+*.log
+__pycache__/
+*.pyc
+.venv/
+
+# OS noise that shipped with the assignment folder
+*:Zone.Identifier

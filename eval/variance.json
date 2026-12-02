@@ -1,0 +1,165 @@
+{
+  "reps_used_for_mean": [
+    2,
+    3
+  ],
+  "reps_examined": [
+    1,
+    2,
+    3
+  ],
+  "cells_examined": 72,
+  "unstable_cells": [
+    {
+      "model": "Nemotron 3.5 Lightning 30B",
+      "arm": "v1",
+      "id": "Q2",
+      "verdicts": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "model": "Nemotron 3.5 Lightning 30B",
+      "arm": "v1",
+      "id": "Q5",
+      "verdicts": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "model": "Nemotron 3.5 Lightning 30B",
+      "arm": "v1",
+      "id": "T1-voided",
+      "verdicts": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "Nemotron 3.5 Lightning 30B",
+      "arm": "v1",
+      "id": "T2-unanswerable",
+      "verdicts": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "Nemotron 3.5 Lightning 30B",
+      "arm": "v2",
+      "id": "Q2",
+      "verdicts": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "Nemotron 3.5 Lightning 30B",
+      "arm": "v2",
+      "id": "T1-voided",
+      "verdicts": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "StepFun step-5-preview",
+      "arm": "v1",
+      "id": "Q3",
+      "verdicts": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "StepFun step-5-preview",
+      "arm": "v2",
+      "id": "Q4",
+      "verdicts": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "model": "StepFun step-5-preview",
+      "arm": "v2",
+      "id": "Q8",
+      "verdicts": [
+        true,
+        false
+      ]
+    },
+    {
+      "model": "Nemotron 3 Ultra 550B",
+      "arm": "v1",
+      "id": "Q2",
+      "verdicts": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "Nemotron 3 Ultra 550B",
+      "arm": "v1",
+      "id": "Q5",
+      "verdicts": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "model": "Nemotron 3 Ultra 550B",
+      "arm": "v1",
+      "id": "Q7",
+      "verdicts": [
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "per_model": {
+    "Nemotron 3.5 Lightning 30B": {
+      "v1": {
+        "unstable_cells": 4,
+        "cells": 12
+      },
+      "v2": {
+        "unstable_cells": 2,
+        "cells": 12
+      }
+    },
+    "StepFun step-5-preview": {
+      "v1": {
+        "unstable_cells": 1,
+        "cells": 12
+      },
+      "v2": {
+        "unstable_cells": 2,
+        "cells": 12
+      }
+    },
+    "Nemotron 3 Ultra 550B": {
+      "v1": {
+        "unstable_cells": 3,
+        "cells": 12
+      },
+      "v2": {
+        "unstable_cells": 0,
+        "cells": 12
+      }
+    }
+  }
+}

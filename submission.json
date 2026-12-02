@@ -1,0 +1,1 @@
+{ "agent_cmd": "python3 run_agent.py", "sql_cmd": "python3 run_sql.py" }

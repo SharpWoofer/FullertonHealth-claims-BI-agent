@@ -1,0 +1,413 @@
+provider_id,name,type,country_code,region
+1,Harbour Family Clinic 1,1,MY,S
+2,Southbay Hospital 2,1,ID,W
+3,Central Medical 3,1,SG,C
+4,Riverside Hospital 4,1,SG,W
+5,Cedar Clinic 5,2,MY,S
+6,Lakeside Family Clinic 6,1,ID,E
+7,Parkway Clinic 7,1,SG,E
+8,Cedar Clinic 8,2,MY,C
+9,Lotus Dental 9,1,SG,E
+10,Northpoint Family Clinic 10,1,ID,N
+11,Riverside Family Clinic 11,201,SG,S
+12,Parkway Family Clinic 12,1,ID,E
+13,Lakeside Medical 13,2,SG,N
+14,Garden Hospital 14,2,MY,S
+15,Hillview Hospital 15,1,SG,E
+16,Cedar Clinic 16,1,ID,N
+17,Parkway Family Clinic 17,1,ID,C
+18,Lakeside Medical 18,2,ID,W
+19,Southbay Dental 19,1,VN,S
+20,Westend Hospital 20,1,SG,C
+21,Northpoint Dental 21,1,SG,S
+22,Central Clinic 22,101,MY,S
+23,Cedar Dental 23,1,MY,W
+24,Eastgate Hospital 24,1,SG,C
+25,Harbour Clinic 25,2,ID,C
+26,Cedar Family Clinic 26,1,ID,W
+27,Harbour Family Clinic 27,201,SG,S
+28,Central Family Clinic 28,101,MY,C
+29,Garden Family Clinic 29,2,MY,C
+30,Lotus Hospital 30,101,VN,C
+31,Harbour Clinic 31,101,SG,E
+32,Riverside Hospital 32,201,SG,N
+33,Orchid Clinic 33,201,ID,C
+34,Garden Dental 34,201,ID,S
+35,Orchid Hospital 35,1,SG,S
+36,Cedar Medical 36,2,VN,W
+37,Southbay Family Clinic 37,1,VN,C
+38,Riverside Medical 38,1,SG,N
+39,Riverside Hospital 39,1,MY,N
+40,Harbour Medical 40,1,ID,N
+41,Central Hospital 41,1,ID,W
+42,Garden Hospital 42,1,SG,S
+43,Cedar Dental 43,1,ID,N
+44,Lakeside Dental 44,1,MY,N
+45,Southbay Clinic 45,1,ID,E
+46,Central Medical 46,1,ID,C
+47,Parkway Medical 47,1,SG,S
+48,Central Dental 48,2,ID,C
+49,Southbay Hospital 49,101,SG,N
+50,Orchid Medical 50,1,VN,W
+51,Orchid Dental 51,101,SG,S
+52,Parkway Family Clinic 52,101,SG,W
+53,Maple Hospital 53,2,SG,W
+54,Hillview Medical 54,201,SG,C
+55,Harbour Family Clinic 55,1,ID,C
+56,Lotus Hospital 56,1,SG,C
+57,Garden Clinic 57,1,SG,S
+58,Lotus Hospital 58,1,SG,C
+59,Central Dental 59,2,SG,C
+60,Lotus Family Clinic 60,1,MY,E
+61,Parkway Medical 61,2,SG,E
+62,Lotus Clinic 62,1,SG,C
+63,Central Clinic 63,1,VN,C
+64,Lotus Family Clinic 64,101,SG,S
+65,Garden Dental 65,101,SG,E
+66,Cedar Hospital 66,1,MY,C
+67,Southbay Clinic 67,101,SG,S
+68,Lotus Clinic 68,2,SG,S
+69,Northpoint Medical 69,2,SG,S
+70,Orchid Family Clinic 70,1,ID,E
+71,Orchid Clinic 71,1,VN,W
+72,Harbour Clinic 72,1,ID,S
+73,Hillview Medical 73,2,MY,C
+74,Westend Clinic 74,1,ID,S
+75,Orchid Family Clinic 75,1,MY,S
+76,Harbour Family Clinic 76,1,SG,N
+77,Riverside Medical 77,2,VN,E
+78,Lotus Dental 78,201,ID,S
+79,Riverside Medical 79,201,VN,S
+80,Harbour Medical 80,2,VN,E
+81,Parkway Medical 81,1,ID,N
+82,Harbour Dental 82,1,SG,W
+83,Orchid Medical 83,1,SG,S
+84,Hillview Clinic 84,201,SG,E
+85,Westend Dental 85,2,SG,C
+86,Harbour Clinic 86,101,SG,E
+87,Hillview Clinic 87,1,SG,W
+88,Cedar Family Clinic 88,1,SG,C
+89,Lotus Hospital 89,1,SG,N
+90,Harbour Hospital 90,101,ID,C
+91,Maple Medical 91,1,ID,N
+92,Lotus Family Clinic 92,2,VN,N
+93,Hillview Hospital 93,1,ID,W
+94,Maple Family Clinic 94,1,SG,S
+95,Parkway Medical 95,2,SG,E
+96,Orchid Clinic 96,1,SG,S
+97,Northpoint Hospital 97,2,SG,W
+98,Southbay Medical 98,1,SG,S
+99,Hillview Hospital 99,2,MY,C
+100,Orchid Medical 100,2,SG,S
+101,Garden Clinic 101,1,ID,W
+102,Cedar Clinic 102,1,MY,C
+103,Maple Dental 103,1,SG,S
+104,Maple Clinic 104,101,SG,N
+105,Riverside Medical 105,2,ID,C
+106,Westend Medical 106,101,SG,N
+107,Cedar Dental 107,2,SG,C
+108,Cedar Dental 108,2,MY,C
+109,Lotus Hospital 109,1,SG,S
+110,Eastgate Dental 110,1,ID,S
+111,Hillview Hospital 111,1,ID,S
+112,Central Family Clinic 112,1,SG,E
+113,Westend Clinic 113,1,SG,S
+114,Garden Medical 114,1,SG,W
+115,Eastgate Dental 115,1,SG,W
+116,Cedar Hospital 116,201,SG,N
+117,Cedar Hospital 117,1,ID,N
+118,Hillview Dental 118,101,VN,W
+119,Maple Hospital 119,2,MY,S
+120,Hillview Dental 120,1,SG,W
+121,Southbay Dental 121,2,SG,W
+122,Northpoint Hospital 122,1,VN,W
+123,Southbay Clinic 123,1,MY,W
+124,Eastgate Medical 124,1,SG,W
+125,Eastgate Family Clinic 125,1,SG,W
+126,Orchid Dental 126,1,SG,N
+127,Maple Hospital 127,1,SG,E
+128,Central Clinic 128,2,SG,S
+129,Harbour Hospital 129,1,SG,S
+130,Central Hospital 130,201,SG,W
+131,Cedar Family Clinic 131,1,ID,C
+132,Maple Clinic 132,2,VN,S
+133,Central Hospital 133,1,VN,E
+134,Lotus Dental 134,1,MY,S
+135,Maple Medical 135,1,SG,E
+136,Northpoint Clinic 136,2,ID,C
+137,Lakeside Hospital 137,1,ID,E
+138,Southbay Family Clinic 138,1,SG,W
+139,Central Dental 139,201,ID,W
+140,Parkway Medical 140,2,ID,E
+141,Lotus Hospital 141,2,MY,W
+142,Maple Hospital 142,1,SG,S
+143,Central Family Clinic 143,101,ID,S
+144,Northpoint Hospital 144,2,ID,E
+145,Orchid Family Clinic 145,1,SG,S
+146,Hillview Family Clinic 146,1,SG,C
+147,Hillview Hospital 147,1,ID,S
+148,Maple Dental 148,1,SG,S
+149,Southbay Dental 149,1,ID,N
+150,Riverside Dental 150,2,SG,E
+151,Lakeside Dental 151,1,ID,E
+152,Maple Hospital 152,1,SG,W
+153,Hillview Medical 153,1,SG,S
+154,Maple Hospital 154,201,SG,S
+155,Maple Dental 155,1,SG,C
+156,Westend Hospital 156,1,VN,N
+157,Hillview Medical 157,1,ID,E
+158,Westend Medical 158,1,SG,N
+159,Maple Medical 159,2,MY,W
+160,Harbour Hospital 160,1,SG,W
+161,Garden Clinic 161,1,SG,W
+162,Central Dental 162,1,SG,C
+163,Harbour Medical 163,1,MY,C
+164,Central Medical 164,1,VN,W
+165,Cedar Hospital 165,1,MY,C
+166,Lotus Dental 166,1,SG,C
+167,Hillview Hospital 167,2,VN,C
+168,Central Medical 168,2,VN,E
+169,Garden Medical 169,1,ID,N
+170,Parkway Dental 170,2,SG,W
+171,Riverside Family Clinic 171,2,SG,W
+172,Riverside Family Clinic 172,2,SG,C
+173,Lotus Medical 173,1,ID,C
+174,Garden Family Clinic 174,101,SG,N
+175,Cedar Family Clinic 175,1,SG,C
+176,Eastgate Clinic 176,1,VN,E
+177,Hillview Hospital 177,1,ID,W
+178,Harbour Dental 178,2,SG,C
+179,Central Medical 179,201,SG,C
+180,Harbour Family Clinic 180,1,MY,S
+181,Southbay Dental 181,101,SG,S
+182,Parkway Dental 182,201,VN,W
+183,Lakeside Family Clinic 183,2,SG,S
+184,Maple Dental 184,1,SG,W
+185,Westend Clinic 185,1,ID,E
+186,Central Dental 186,101,SG,N
+187,Westend Dental 187,1,MY,S
+188,Northpoint Dental 188,2,MY,N
+189,Westend Medical 189,101,SG,W
+190,Eastgate Clinic 190,1,VN,C
+191,Maple Medical 191,1,ID,N
+192,Central Medical 192,201,MY,N
+193,Central Medical 193,1,SG,E
+194,Hillview Dental 194,101,MY,W
+195,Westend Medical 195,1,SG,C
+196,Lotus Medical 196,101,MY,E
+197,Orchid Dental 197,1,ID,C
+198,Harbour Family Clinic 198,2,SG,C
+199,Southbay Dental 199,101,MY,W
+200,Lakeside Family Clinic 200,1,MY,C
+201,Lotus Family Clinic 201,101,SG,S
+202,Riverside Dental 202,1,MY,W
+203,Cedar Dental 203,1,ID,S
+204,Harbour Medical 204,1,SG,C
+205,Central Dental 205,1,SG,W
+206,Garden Dental 206,101,SG,S
+207,Cedar Family Clinic 207,1,SG,W
+208,Orchid Family Clinic 208,101,MY,C
+209,Lakeside Dental 209,101,SG,N
+210,Riverside Family Clinic 210,201,MY,N
+211,Central Clinic 211,1,SG,E
+212,Harbour Family Clinic 212,2,VN,E
+213,Parkway Medical 213,1,SG,W
+214,Cedar Medical 214,1,MY,N
+215,Parkway Hospital 215,2,MY,W
+216,Garden Medical 216,1,VN,E
+217,Southbay Clinic 217,101,SG,W
+218,Southbay Hospital 218,1,VN,W
+219,Northpoint Family Clinic 219,2,VN,W
+220,Eastgate Family Clinic 220,1,ID,W
+221,Central Medical 221,1,ID,E
+222,Maple Family Clinic 222,1,MY,W
+223,Northpoint Clinic 223,101,SG,W
+224,Lotus Family Clinic 224,2,ID,S
+225,Lakeside Medical 225,2,MY,C
+226,Cedar Medical 226,2,SG,N
+227,Eastgate Clinic 227,1,SG,S
+228,Hillview Family Clinic 228,2,SG,S
+229,Cedar Hospital 229,101,SG,E
+230,Lotus Family Clinic 230,101,MY,E
+231,Eastgate Family Clinic 231,2,VN,E
+232,Eastgate Clinic 232,1,ID,S
+233,Maple Dental 233,201,ID,C
+234,Cedar Dental 234,1,SG,C
+235,Lakeside Family Clinic 235,1,SG,E
+236,Riverside Dental 236,1,SG,C
+237,Northpoint Medical 237,2,SG,W
+238,Hillview Dental 238,1,VN,N
+239,Hillview Dental 239,1,VN,S
+240,Garden Dental 240,1,VN,C
+241,Maple Medical 241,101,SG,N
+242,Northpoint Dental 242,101,ID,E
+243,Lakeside Medical 243,1,SG,S
+244,Central Family Clinic 244,1,ID,E
+245,Hillview Medical 245,201,SG,W
+246,Riverside Hospital 246,201,SG,N
+247,Riverside Medical 247,2,ID,S
+248,Cedar Hospital 248,1,SG,S
+249,Riverside Family Clinic 249,2,ID,C
+250,Orchid Medical 250,201,SG,C
+251,Garden Clinic 251,2,SG,N
+252,Lakeside Medical 252,1,SG,N
+253,Harbour Medical 253,2,SG,C
+254,Central Dental 254,1,SG,E
+255,Central Dental 255,1,MY,C
+256,Cedar Hospital 256,1,SG,N
+257,Eastgate Dental 257,1,SG,N
+258,Lotus Dental 258,1,SG,N
+259,Garden Clinic 259,1,SG,C
+260,Westend Family Clinic 260,1,MY,C
+261,Eastgate Hospital 261,2,MY,N
+262,Central Hospital 262,2,ID,S
+263,Lotus Medical 263,1,SG,W
+264,Maple Clinic 264,1,SG,E
+265,Lakeside Medical 265,2,ID,W
+266,Orchid Clinic 266,1,SG,N
+267,Lakeside Medical 267,1,ID,C
+268,Westend Family Clinic 268,2,VN,W
+269,Southbay Dental 269,101,SG,N
+270,Northpoint Family Clinic 270,1,VN,C
+271,Garden Dental 271,1,MY,N
+272,Westend Family Clinic 272,1,SG,E
+273,Cedar Dental 273,101,MY,C
+274,Southbay Hospital 274,1,MY,E
+275,Hillview Family Clinic 275,101,SG,E
+276,Orchid Medical 276,1,SG,W
+277,Maple Clinic 277,1,SG,C
+278,Parkway Dental 278,1,SG,E
+279,Lakeside Hospital 279,1,SG,N
+280,Cedar Hospital 280,1,SG,N
+281,Southbay Dental 281,1,SG,W
+282,Riverside Hospital 282,1,SG,W
+283,Southbay Hospital 283,1,SG,E
+284,Parkway Hospital 284,1,SG,S
+285,Riverside Medical 285,2,SG,E
+286,Harbour Dental 286,2,SG,S
+287,Westend Medical 287,1,SG,E
+288,Orchid Clinic 288,1,SG,W
+289,Orchid Family Clinic 289,1,VN,C
+290,Southbay Dental 290,1,SG,W
+291,Lakeside Medical 291,2,SG,C
+292,Maple Family Clinic 292,1,SG,N
+293,Northpoint Dental 293,1,SG,W
+294,Maple Family Clinic 294,1,ID,S
+295,Southbay Clinic 295,1,SG,S
+296,Lakeside Family Clinic 296,2,VN,S
+297,Garden Family Clinic 297,1,SG,C
+298,Cedar Clinic 298,1,SG,W
+299,Northpoint Hospital 299,1,SG,C
+300,Northpoint Family Clinic 300,101,MY,E
+301,Central Dental 301,1,SG,E
+302,Northpoint Clinic 302,1,ID,N
+303,Eastgate Clinic 303,1,SG,E
+304,Orchid Clinic 304,2,SG,C
+305,Northpoint Hospital 305,201,SG,N
+306,Cedar Hospital 306,2,SG,E
+307,Westend Medical 307,201,MY,W
+308,Lotus Family Clinic 308,201,SG,N
+309,Garden Clinic 309,1,MY,W
+310,Westend Hospital 310,2,VN,E
+311,Hillview Dental 311,1,SG,E
+312,Harbour Family Clinic 312,1,ID,N
+313,Parkway Family Clinic 313,1,MY,C
+314,Lakeside Clinic 314,1,ID,S
+315,Hillview Dental 315,1,VN,N
+316,Parkway Family Clinic 316,2,SG,C
+317,Southbay Dental 317,1,SG,N
+318,Garden Medical 318,1,SG,W
+319,Garden Medical 319,1,SG,N
+320,Westend Hospital 320,1,MY,E
+321,Northpoint Medical 321,1,ID,S
+322,Orchid Hospital 322,2,SG,S
+323,Harbour Dental 323,1,ID,S
+324,Northpoint Family Clinic 324,2,VN,W
+325,Riverside Family Clinic 325,201,SG,W
+326,Riverside Family Clinic 326,2,VN,C
+327,Eastgate Family Clinic 327,2,VN,C
+328,Garden Medical 328,2,MY,S
+329,Harbour Dental 329,101,ID,C
+330,Maple Hospital 330,101,VN,E
+331,Garden Family Clinic 331,1,SG,C
+332,Parkway Clinic 332,201,SG,S
+333,Lotus Family Clinic 333,101,ID,W
+334,Westend Family Clinic 334,1,SG,N
+335,Harbour Family Clinic 335,101,SG,E
+336,Garden Clinic 336,1,ID,W
+337,Garden Dental 337,1,ID,N
+338,Harbour Family Clinic 338,1,VN,S
+339,Maple Hospital 339,1,MY,N
+340,Riverside Family Clinic 340,1,ID,S
+341,Cedar Hospital 341,1,SG,N
+342,Eastgate Hospital 342,1,ID,C
+343,Maple Medical 343,1,MY,N
+344,Riverside Hospital 344,1,MY,N
+345,Lakeside Clinic 345,201,MY,C
+346,Westend Hospital 346,1,MY,W
+347,Parkway Family Clinic 347,1,SG,N
+348,Central Family Clinic 348,1,SG,N
+349,Maple Family Clinic 349,1,ID,E
+350,Orchid Medical 350,101,MY,W
+351,Eastgate Medical 351,2,VN,N
+352,Eastgate Clinic 352,1,ID,N
+353,Lotus Clinic 353,1,ID,E
+354,Orchid Hospital 354,1,MY,N
+355,Riverside Family Clinic 355,1,ID,N
+356,Lakeside Family Clinic 356,1,ID,E
+357,Parkway Dental 357,101,SG,W
+358,Garden Dental 358,2,SG,E
+359,Westend Family Clinic 359,2,VN,W
+360,Northpoint Medical 360,1,SG,E
+361,Lakeside Family Clinic 361,1,SG,C
+362,Garden Dental 362,1,ID,N
+363,Lotus Family Clinic 363,2,ID,W
+364,Cedar Clinic 364,1,SG,W
+365,Cedar Medical 365,201,SG,S
+366,Southbay Dental 366,1,ID,N
+367,Southbay Family Clinic 367,1,SG,C
+368,Garden Dental 368,201,SG,E
+369,Central Hospital 369,1,SG,E
+370,Southbay Family Clinic 370,1,SG,N
+371,Garden Dental 371,1,SG,C
+372,Cedar Family Clinic 372,2,SG,S
+373,Hillview Dental 373,1,VN,S
+374,Eastgate Medical 374,101,ID,W
+375,Cedar Family Clinic 375,2,VN,N
+376,Hillview Family Clinic 376,101,MY,S
+377,Westend Medical 377,1,ID,S
+378,Riverside Dental 378,1,ID,C
+379,Eastgate Hospital 379,1,MY,N
+380,Parkway Dental 380,1,SG,W
+381,Central Medical 381,201,ID,N
+382,Southbay Hospital 382,1,SG,C
+383,Garden Medical 383,1,MY,N
+384,Westend Medical 384,1,ID,S
+385,Maple Medical 385,1,SG,C
+386,Orchid Clinic 386,1,VN,C
+387,Southbay Family Clinic 387,2,SG,N
+388,Garden Hospital 388,201,MY,S
+389,Northpoint Hospital 389,1,SG,C
+390,Orchid Clinic 390,1,SG,C
+391,Riverside Hospital 391,1,SG,N
+392,Southbay Hospital 392,1,SG,E
+393,Cedar Dental 393,1,SG,N
+394,Garden Dental 394,1,ID,W
+395,Northpoint Medical 395,1,SG,E
+396,Orchid Family Clinic 396,201,ID,S
+397,Westend Hospital 397,1,ID,S
+398,Hillview Dental 398,1,SG,N
+399,Parkway Hospital 399,1,SG,S
+400,Lotus Hospital 400,2,ID,S
+401,harbour family clinic 1.,1,MY,S
+402,southbay hospital 2.,1,ID,W
+403,central medical 3.,1,SG,C
+404,riverside hospital 4.,1,SG,W
+405,cedar clinic 5.,2,MY,S
+406,lakeside family clinic 6.,1,ID,E
+407,parkway clinic 7.,1,SG,E
+408,cedar clinic 8.,2,MY,C
+409,lotus dental 9.,1,SG,E
+410,northpoint family clinic 10.,1,ID,N
+411,riverside family clinic 11.,201,SG,S
+412,parkway family clinic 12.,1,ID,E
